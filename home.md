@@ -13,4 +13,8 @@ The [chapter 1](https://github.com/ROBOTIS-GIT/DynamixelSDK/wiki/1.-Quick-Overvi
 ### [[2. Hardware Settings]]
 ### [[3. Software Preparation]]
 ### [[4. SDK Example]]
+<<<<<<< HEAD
 ### [[5. API Reference]]
+=======
+### [[5. API Reference]]
+>>>>>>> develop
