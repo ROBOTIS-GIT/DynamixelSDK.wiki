@@ -1,7 +1,7 @@
 <!---
-![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/DynamixelSDK/Home/3.png?raw=true)
+![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/DynamixelSDK/Home/DYNAMIXEL_SDK_Logo.jpg?raw=true)
 
-![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/DynamixelSDK/Home/1.png)
+![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/DynamixelSDK/Home/DXL_SDK_image.jpg?raw=true)
 --->
 This document describes Dynamixel SDK of the range from API to actual applications.
 
