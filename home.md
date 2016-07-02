@@ -15,4 +15,7 @@ The [chapter 1](https://github.com/ROBOTIS-GIT/DynamixelSDK/wiki/1.-Quick-Overvi
 
 -----------------------------------------------------------------------------------------
 
+<!--  
+### [[I don't have much time. Just let me ]]
+ -->
 ### [[FAQ]]
