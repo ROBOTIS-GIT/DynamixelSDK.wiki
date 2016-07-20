@@ -2,15 +2,17 @@
 - Get VCP Drivers at [the FTDI page](http://www.ftdichip.com/Drivers/VCP.htm).
 
 - Check if the sources needed for Driver Installation is in the folder shown below.
- - Linux source directory : /usr/src/linux-2.6.28/
+ - Linux source directory : /usr/src/linux-xx.yy.zz/
  - Temporary directory for Driver source build
+
+ - See your Linux Kernel version by the command : `cat /proc/version`
 
 - Install the Driver 
  - Copy the files to /usr/src/ftdi_sio directory.
    ```bash
-   /usr/src/linux-2.6.28/drivers/usb/serial/ftdi_sio.h
-   /usr/src/linux-2.6.28/drivers/usb/serial/ftdi_sio.c
-   /usr/src/linux-2.6.28/drivers/usb/serial/usb-serial.h
+   /usr/src/linux-xx.yy.zz/drivers/usb/serial/ftdi_sio.h
+   /usr/src/linux-xx.yy.zz/drivers/usb/serial/ftdi_sio.c
+   /usr/src/linux-xx.yy.zz/drivers/usb/serial/usb-serial.h
    ``` 
  
  - Set the response speed to 1 msec.
@@ -134,4 +136,10 @@ Response speed should be reset to make USB2Dynamixel and Dynamixel respond faste
 
 ##### Setting in Linux
 
-   See previous procedure (Driver Installation) how to change response speed.
+- See how much your latency timer of the USB port is by:
+
+`cat /sys/bus/usb-serial/devices/ttyUSB0/latency_timer`
+
+- To change it to 1ms, for example, type below:
+
+`echo 1 > /sys/bus/usb-serial/devices/ttyUSB0/latency_timer`
