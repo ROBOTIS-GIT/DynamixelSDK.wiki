@@ -115,7 +115,7 @@
 **[Setting in Linux](#setting-in-linux)**
 
 
-##### Setting in Windows
+## Setting in Windows
 
 Response speed should be reset to make USB2Dynamixel and Dynamixel respond faster. Follow below.
 
@@ -134,7 +134,7 @@ Response speed should be reset to make USB2Dynamixel and Dynamixel respond faste
 ![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/DynamixelSDK/2.HardwareSettings/Response%20Time/timesetting3.png)
 
 
-##### Setting in Linux
+## Setting in Linux
 
 - See how much your latency timer of the USB port is by:
 
