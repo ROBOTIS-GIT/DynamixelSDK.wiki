@@ -7,7 +7,7 @@ This document describes Dynamixel SDK of the range from API to actual applicatio
 ### [[1. Quick Overview]]
 gives an overview of this document. 
 
-### [[2. Hardware Settings]]
+### [[2. Hardware Setup]]
 shows the hardware settings for Dynamixel activation.
 
 ### [[3. Software Preparation]]
