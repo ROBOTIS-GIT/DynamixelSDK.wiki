@@ -28,11 +28,72 @@ The SDK 3.x has over 10 example source codes in each languages, which is necessa
 
 ## 3. Multi Port
 
-Previous SDKs could open only one serial port. The users didn't have a choice to control Dynamixels that have same ID number, for example. SDK 3.0 opens the serial ports as much as the users want.  
+Previous SDKs could open only one serial port. The users didn't have a choice to control Dynamixels that have same ID number, for example. SDK 3.x opens the serial ports as much as the users want.
+
+* Dynamixel SDK 2.x
+
+None
+
+* Dynamixel SDK 3.x
+
+```cpp
+// Initialize PortHandler instance
+// Set the port path
+// Get methods and members of PortHandlerLinux or PortHandlerWindows
+dynamixel::PortHandler *portHandler1 = dynamixel::PortHandler::getPortHandler(/dev/ttyUSB0);
+dynamixel::PortHandler *portHandler2 = dynamixel::PortHandler::getPortHandler(/dev/ttyUSB1);
+
+// Open port1
+portHandler1->openPort();
+
+// Open port2
+portHandler2->openPort();
+```
 
 ## 4. Sync / Bulk Read and Write
 
-Previously, SDKs didn't have or had lack of APIs for Sync and Bulk Read Write, which are used for controlling multiple Dynamixels simultaneously. SDK 3.0 has now all functions for using them in modularized form.
+Previously, SDKs didn't have or had lack of APIs for Sync and Bulk Read Write, which are used for controlling multiple Dynamixels simultaneously. SDK 3.x has now all functions for using them in modularized form.
+
+* Dynamixel SDK 2.x
+
+```cpp
+// Make syncwrite packet
+dxl_set_txpacket_id(BROADCAST_ID);
+dxl_set_txpacket_instruction(INST_SYNC_WRITE);
+dxl_set_txpacket_parameter(0, P_GOAL_POSITION_L);
+dxl_set_txpacket_parameter(1, 2);
+for( i=0; i<NUM_ACTUATOR; i++ )
+{
+  dxl_set_txpacket_parameter(2+3*i, id[i]);
+  dxl_set_txpacket_parameter(2+3*i+1, dxl_get_lowbyte(dxl_goal_position));
+  dxl_set_txpacket_parameter(2+3*i+2, dxl_get_highbyte(dxl_goal_position));
+}
+dxl_set_txpacket_length((2+1)*NUM_ACTUATOR+4);
+
+// Send syncwrite packet
+dxl_txrx_packet();
+```
+
+* Dynamixel SDK 3.x
+
+```cpp
+// Initialize GroupSyncWrite instance
+dynamixel::GroupSyncWrite groupSyncWrite(portHandler, packetHandler, ADDR_MX_GOAL_POSITION, LEN_MX_GOAL_POSITION);
+
+// Allocate goal position value into byte array
+param_goal_position[0] = DXL_LOBYTE(dxl_goal_position);
+param_goal_position[1] = DXL_HIBYTE(dxl_goal_position);
+
+// Add Dynamixel goal position value to the Syncwrite parameter storage
+groupSyncWrite.addParam(DXL1_ID, param_goal_position);
+groupSyncWrite.addParam(DXL2_ID, param_goal_position);
+
+// Syncwrite goal position
+groupSyncWrite.txPacket();
+
+// Clear syncwrite parameter storage
+groupSyncWrite.clearParam();
+```
 
 ## 5. Library for ROS
 
