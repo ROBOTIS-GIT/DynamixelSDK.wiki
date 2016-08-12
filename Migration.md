@@ -12,7 +12,7 @@ Dynamixel SDK 1.0, 2.0 were developed for Desktop and Laptop. When the SBCs beca
 
 #### 1.1.2 OS
 
-In the previous SDKs, there was much versions that could be used in each OS types, and their codes were different with each others. The users who want to change their development environment had a hard time to modify the codes by themselves. Or, if there was the OS that couldn't be supported by the previous SDKs, the users should be the explorers. SDK 3.0 makes the program run with the same code on different OS. SDK 3.0 was tested in various [OS](https://github.com/ROBOTIS-GIT/DynamixelSDK/wiki/2.1-Dynamixel-Controller), and will be tested further. 
+In the previous SDKs, there was much versions that could be used in each OS types (Windows and Linux), and their codes were different with each others. The users who want to change their development environment had a hard time to modify the codes by themselves. Or, if there was the OS that couldn't be supported by the previous SDKs, the users should be the explorers. SDK 3.0 makes the program run with the same code on different OS. SDK 3.0 was tested in various [OS](https://github.com/ROBOTIS-GIT/DynamixelSDK/wiki/2.1-Dynamixel-Controller), and will be tested further. 
 
 ### 1.2 Languages
 
