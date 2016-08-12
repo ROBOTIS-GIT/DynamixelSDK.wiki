@@ -1,6 +1,6 @@
 # Migration guide
 
-DynamixelSDK 3.0 has been improved in various ways from DynamixelSDK 1.0 and 2.0.
+DynamixelSDK 3.x has been improved in various ways from DynamixelSDK 1.x and 2.x.
 
 if you are coming for previous version of Dynamixel SDKs, go to the [E-manual support page](http://support.robotis.com/en/)
 
@@ -8,23 +8,23 @@ if you are coming for previous version of Dynamixel SDKs, go to the [E-manual su
 ### 1.1 Controllers
 #### 1.1.1 Hardwares
 
-Dynamixel SDK 1.0, 2.0 were developed for Desktop and Laptop. When the SBCs became famous, and many users was going to use Dynamixels in SBC mixed platforms, previous SDKs couldn't support fully on their demands. Dynamixel SDK 3.0 has been developed by testing on the various platforms has been scheduled to be tested with several SBCs. Check the list that shows [tested SBCs](https://github.com/ROBOTIS-GIT/DynamixelSDK/wiki/2.1-Dynamixel-Controller).
+Dynamixel SDK 1.x, 2.x were developed for Desktop and Laptop. When the SBCs became famous, and many users was going to use Dynamixels in SBC mixed platforms, previous SDKs couldn't support fully on their demands. Dynamixel SDK 3.x has been developed by testing on the various platforms has been scheduled to be tested with several SBCs. Check the list that shows [tested SBCs](https://github.com/ROBOTIS-GIT/DynamixelSDK/wiki/2.1-Dynamixel-Controller).
 
 #### 1.1.2 OS
 
-In the previous SDKs, there was much versions that could be used in each OS types (Windows and Linux), and their codes were different with each others. The users who want to change their development environment had a hard time to modify the codes by themselves. Or, if there was the OS that couldn't be supported by the previous SDKs, the users should be the explorers. SDK 3.0 makes the program run with the same code on different OS. SDK 3.0 was tested in various [OS](https://github.com/ROBOTIS-GIT/DynamixelSDK/wiki/2.1-Dynamixel-Controller), and will be tested further. 
+In the previous SDKs, there was much versions that could be used in each OS types (Windows and Linux), and their codes were different with each others. The users who want to change their development environment had a hard time to modify the codes by themselves. Or, if there was the OS that couldn't be supported by the previous SDKs, the users should be the explorers. SDK 3.x makes the program run with the same code on different OS. SDK 3.x was tested in various [OS](https://github.com/ROBOTIS-GIT/DynamixelSDK/wiki/2.1-Dynamixel-Controller), and will be tested further. 
 
 ### 1.2 Languages
 
-The SDK 3.0 expands its support to the Python and the Java programming language, but pulls out of the Visual Basic.
+The SDK 3.x expands its support to the Python and the Java programming language, but pulls out of the Visual Basic.
 
 ### 1.3 Dynamixel Protocols
 
-Previous SDK sources were separated by two protocols: 1.0 and 2.0. Using SDK 3.0, the users can select the protocol in the source code rather than selecting the API library.   
+Previous SDK sources were separated by two protocols: 1.x and 2.x. Using SDK 3.x, the users can select the protocol in the source code rather than selecting the API library.   
 
 ## 2. SDK Examples
 
-The SDK 3.0 has over 10 example source codes in each languages, which is necessary for using all functions that Dynamixels have. It provides by 7 [languages](https://github.com/ROBOTIS-GIT/DynamixelSDK/wiki/4.-SDK-Example) (C, C++, C#, Python, Java, MATLAB, LabVIEW), two OS (Windows and Linux, except C# and LabVIEW).   
+The SDK 3.x has over 10 example source codes in each languages, which is necessary for using all functions that Dynamixels have. It provides by 7 [languages](https://github.com/ROBOTIS-GIT/DynamixelSDK/wiki/4.-SDK-Example) (C, C++, C#, Python, Java, MATLAB, LabVIEW), two OS (Windows and Linux, except C# and LabVIEW).   
 
 ## 3. Multi Port
 
@@ -36,8 +36,8 @@ Previously, SDKs didn't have or had lack of APIs for Sync and Bulk Read Write, w
 
 ## 5. Library for ROS
 
-SDK 3.0 is available for ROS system as a Dynamixel API Library. 
+SDK 3.x is available for ROS system as a Dynamixel API Library. 
 
 ## 6. Code Style
 
-SDK 3.0 source code and its ROS examples, such as the source codes for Thormang, ROBOTIS-OP, ROBOTIS-Manipulator, have unified coding style ([Google C++ code style](https://google.github.io/styleguide/cppguide.html)).
+SDK 3.x source code and its ROS examples, such as the source codes for Thormang, ROBOTIS-OP, ROBOTIS-Manipulator, have unified coding style ([Google C++ code style](https://google.github.io/styleguide/cppguide.html)).
