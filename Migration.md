@@ -1,20 +1,43 @@
-## Migration guide
+# Migration guide
 
+DynamixelSDK 3.0 has been improved in various ways from DynamixelSDK 1.0 and 2.0.
 
-### 1. All in One
-#### 1.1 Languages
+if you are coming for previous version of Dynamixel SDKs, go to the [E-manual support page](http://support.robotis.com/en/)
 
-#### 1.2 Protocols
+## 1. All in One
+### 1.1 Controllers
+#### 1.1.1 Hardwares
 
-#### 1.3 Controllers
-##### 1.3.1 Hardwares
+Dynamixel SDK 1.0, 2.0 were developed for Desktop and Laptop. When the SBCs became famous, and many users was going to use Dynamixels in SBC mixed platforms, previous SDKs couldn't support fully on their demands. Dynamixel SDK 3.0 has been developed by testing on the various platforms has been scheduled to be tested with several SBCs. Check the list that shows [tested SBCs](https://github.com/ROBOTIS-GIT/DynamixelSDK/wiki/2.1-Dynamixel-Controller).
 
-##### 1.3.2 OS
+#### 1.1.2 OS
 
-### 2. Multi Port
+In the previous SDKs, there was much versions that could be used in each OS types, and their codes were different with each others. The users who want to change their development environment had a hard time to modify the codes by themselves. Or, if there was the OS that couldn't be supported by the previous SDKs, the users should be the explorers. SDK 3.0 makes the program run with the same code on different OS. SDK 3.0 was tested in various [OS](https://github.com/ROBOTIS-GIT/DynamixelSDK/wiki/2.1-Dynamixel-Controller), and will be tested further. 
 
+### 1.2 Languages
 
-### 3. Sync / Bulk Read and Write
+The SDK 3.0 expands its support to the Python and the Java programming language, but pulls out of the Visual Basic.
 
+### 1.3 Dynamixel Protocols
 
-### 4. Code Style
+Previous SDK sources were separated by two protocols: 1.0 and 2.0. Using SDK 3.0, the users can select the protocol in the source code rather than selecting the API library.   
+
+## 2. SDK Examples
+
+The SDK 3.0 has over 10 example source codes in each languages, which is necessary for using all functions that Dynamixels have. It provides by 7 languages (C, C++, C#, Python, Java, MATLAB, LabVIEW), two OS (Windows and Linux, except C# and LabVIEW).   
+
+## 3. Multi Port
+
+Previous SDKs could open only one serial port. The users didn't have a choice to control Dynamixels that have same ID number, for example. SDK 3.0 opens the serial ports as much as the users want.  
+
+## 4. Sync / Bulk Read and Write
+
+Previously, SDKs didn't have or had lack of APIs for Sync and Bulk Read Write, which are used for controlling multiple Dynamixels simultaneously. SDK 3.0 has now all functions for using them in modularized form.
+
+## 5. Library for ROS
+
+SDK 3.0 is available for ROS system as a Dynamixel API Library. 
+
+## 6. Code Style
+
+SDK 3.0 source code and its ROS examples, such as the source codes for Thormang, ROBOTIS-OP, ROBOTIS-Manipulator, have unified coding style ([Google C++ code style](https://google.github.io/styleguide/cppguide.html)).
