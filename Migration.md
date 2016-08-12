@@ -97,7 +97,7 @@ groupSyncWrite.clearParam();
 
 ## 5. Library for ROS
 
-SDK 3.x is available for [ROS system as a Dynamixel API Library](http://wiki.ros.org/dynamixel_sdk). 
+SDK 3.x is available for ROS system as a [Dynamixel API Library](http://wiki.ros.org/dynamixel_sdk). 
 
 ## 6. Code Style
 
