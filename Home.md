@@ -2,10 +2,8 @@
 
 ![](https://raw.githubusercontent.com/ROBOTIS-GIT/ROBOTIS-Documents/master/wiki-images/DynamixelSDK/Home/DXL_SDK_image.jpg)
 
-The Dynamixel SDK Wiki is a Dynamixel SDK user's manual, from API to actual applications.
-
 ### [[1. Quick Overview]]
-Overview of the Dynamixel SDK Wiki 
+Introduction to the Dynamixel SDK and the Dynamixel SDK Wiki 
 
 ### [[2. Hardware Setup]]
 How to set up the necessary hardware to use Dynamixel with the Dynamixel SDK 
