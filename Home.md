@@ -23,7 +23,7 @@ Dynamixel SDK API Documentation
 ### [[Migration]]
 -->
 
-### [[Quick Start]]
+### [[Quick Start Video]]
 The tutorial videos which would let you easily understand in about 20 minutes. The main example which runs the Dynamixel is described with C++ language, for instance. 
 
 ### [[Frequently Asked Questions(FAQ)]]
