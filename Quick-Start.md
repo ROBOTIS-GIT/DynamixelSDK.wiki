@@ -34,23 +34,23 @@
 
 ###Episode 3.2-Software Preparation - Linux
 
-[![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/DynamixelSDK/Quick%20Start/Episode%201-Introduction%20to%20the%20Dynamixel%20SDK%2C%20the%20Dynamixel%20SDK%20Wiki%2C%20and%20the%20Issues%20Section.png)](https://www.youtube.com/watch?v=-WQ2Etmd1VM&list=PLEf1s0tzVSnSgVzf4AREpat_P_HRLSiDn&index=4)
+[![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/DynamixelSDK/Quick%20Start/Episode%201-Introduction%20to%20the%20Dynamixel%20SDK%2C%20the%20Dynamixel%20SDK%20Wiki%2C%20and%20the%20Issues%20Section.png)](https://www.youtube.com/watch?v=VKHyIYsSukM&list=PLEf1s0tzVSnSgVzf4AREpat_P_HRLSiDn&index=4)
 
 ###Episode 3.3-Software Preparation - Windows
 
-[![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/DynamixelSDK/Quick%20Start/Episode%203.3-Software%20Preparation%20-%20Windows.png)](https://www.youtube.com/watch?v=-WQ2Etmd1VM&list=PLEf1s0tzVSnSgVzf4AREpat_P_HRLSiDn&index=5)
+[![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/DynamixelSDK/Quick%20Start/Episode%203.3-Software%20Preparation%20-%20Windows.png)](https://www.youtube.com/watch?v=zb8I05D-LGE&list=PLEf1s0tzVSnSgVzf4AREpat_P_HRLSiDn&index=5)
 
 ###Episode 4.1-ReadWrite C++ Example - Overview
 
-[![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/DynamixelSDK/Quick%20Start/Episode%204.1-ReadWrite%20C%2B%2B%20Example%20-%20Overview.png)](https://www.youtube.com/watch?v=-WQ2Etmd1VM&list=PLEf1s0tzVSnSgVzf4AREpat_P_HRLSiDn&index=6)
+[![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/DynamixelSDK/Quick%20Start/Episode%204.1-ReadWrite%20C%2B%2B%20Example%20-%20Overview.png)](https://www.youtube.com/watch?v=XKbGcwjU9UM&list=PLEf1s0tzVSnSgVzf4AREpat_P_HRLSiDn&index=6)
 
 ###Episode 4.2-ReadWrite C++ Example - Linux
 
-[![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/DynamixelSDK/Quick%20Start/Episode%204.2-ReadWrite%20C%2B%2B%20Example%20-%20Linux.png)](https://www.youtube.com/watch?v=-WQ2Etmd1VM&list=PLEf1s0tzVSnSgVzf4AREpat_P_HRLSiDn&index=7)
+[![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/DynamixelSDK/Quick%20Start/Episode%204.2-ReadWrite%20C%2B%2B%20Example%20-%20Linux.png)](https://www.youtube.com/watch?v=pHC5p3d6NM4&list=PLEf1s0tzVSnSgVzf4AREpat_P_HRLSiDn&index=7)
 
 ###Episode 4.3-ReadWrite C++ Example - Windows
 
-[![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/DynamixelSDK/Quick%20Start/Episode%204.3-ReadWrite%20C%2B%2B%20Example%20-%20Windows.png)](https://www.youtube.com/watch?v=-WQ2Etmd1VM&list=PLEf1s0tzVSnSgVzf4AREpat_P_HRLSiDn&index=8)
+[![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/DynamixelSDK/Quick%20Start/Episode%204.3-ReadWrite%20C%2B%2B%20Example%20-%20Windows.png)](https://www.youtube.com/watch?v=J0xIwmxg-MQ&index=8&list=PLEf1s0tzVSnSgVzf4AREpat_P_HRLSiDn)
 
 ###Parting Thoughts
 
