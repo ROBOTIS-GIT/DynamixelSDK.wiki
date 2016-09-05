@@ -1,22 +1,21 @@
-<!--
-**[Episode 1-Introduction to the Dynamixel SDK, the Dynamixel SDK Wiki, and the Issues Section](#episode 1-introduction to the dynamixel sdk, the dynamixel sdk wiki, and the issues section)**
+* Episode 1-Introduction to the Dynamixel SDK, the Dynamixel SDK Wiki, and the Issues Section
 
-**[Episode 2-Hardware Setup](#windows)**
+* Episode 2-Hardware Setup
 
-**[Episode 3.1-Software Prepraration - Overview](#windows)**
+* Episode 3.1-Software Prepraration - Overview
 
-**[Episode 3.2-Software Preparation - Linux](#windows)**
+* Episode 3.2-Software Preparation - Linux
 
-**[Episode 3.3-Software Preparation - Windows](#windows)**
+* Episode 3.3-Software Preparation - Windows
 
-**[Episode 4.1-ReadWrite C++ Example - Overview](#windows)**
+* Episode 4.1-ReadWrite C++ Example - Overview
 
-**[Episode 4.2-ReadWrite C++ Example - Linux](#windows)**
+* Episode 4.2-ReadWrite C++ Example - Linux
 
-**[Episode 4.3-ReadWrite C++ Example - Windows](#windows)**
+* Episode 4.3-ReadWrite C++ Example - Windows
 
-**[Parting Thoughts](#windows)**
--->
+* Parting Thoughts
+
 
 ---------------------------------------------------------------------------------
 
