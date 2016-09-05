@@ -1,20 +1,20 @@
-* Episode 1-Introduction to the Dynamixel SDK, the Dynamixel SDK Wiki, and the Issues Section
+* [Episode 1-Introduction to the Dynamixel SDK, the Dynamixel SDK Wiki, and the Issues Section](https://www.youtube.com/watch?v=F-sXbIAM0jc&index=1&list=PLEf1s0tzVSnSgVzf4AREpat_P_HRLSiDn)
 
-* Episode 2-Hardware Setup
+* [Episode 2-Hardware Setup](https://www.youtube.com/watch?v=RLnpps8eh6U&list=PLEf1s0tzVSnSgVzf4AREpat_P_HRLSiDn&index=2)
 
-* Episode 3.1-Software Prepraration - Overview
+* [Episode 3.1-Software Prepraration - Overview](https://www.youtube.com/watch?v=-WQ2Etmd1VM&list=PLEf1s0tzVSnSgVzf4AREpat_P_HRLSiDn&index=3)
 
-* Episode 3.2-Software Preparation - Linux
+* [Episode 3.2-Software Preparation - Linux](https://www.youtube.com/watch?v=VKHyIYsSukM&list=PLEf1s0tzVSnSgVzf4AREpat_P_HRLSiDn&index=4)
 
-* Episode 3.3-Software Preparation - Windows
+* [Episode 3.3-Software Preparation - Windows](https://www.youtube.com/watch?v=zb8I05D-LGE&list=PLEf1s0tzVSnSgVzf4AREpat_P_HRLSiDn&index=5)
 
-* Episode 4.1-ReadWrite C++ Example - Overview
+* [Episode 4.1-ReadWrite C++ Example - Overview](https://www.youtube.com/watch?v=XKbGcwjU9UM&list=PLEf1s0tzVSnSgVzf4AREpat_P_HRLSiDn&index=6)
 
-* Episode 4.2-ReadWrite C++ Example - Linux
+* [Episode 4.2-ReadWrite C++ Example - Linux](https://www.youtube.com/watch?v=pHC5p3d6NM4&list=PLEf1s0tzVSnSgVzf4AREpat_P_HRLSiDn&index=7)
 
-* Episode 4.3-ReadWrite C++ Example - Windows
+* [Episode 4.3-ReadWrite C++ Example - Windows](https://www.youtube.com/watch?v=J0xIwmxg-MQ&index=8&list=PLEf1s0tzVSnSgVzf4AREpat_P_HRLSiDn)
 
-* Parting Thoughts
+* [Parting Thoughts](https://www.youtube.com/watch?v=2-6v9EbpD2k&index=9&list=PLEf1s0tzVSnSgVzf4AREpat_P_HRLSiDn)
 
 
 ---------------------------------------------------------------------------------
