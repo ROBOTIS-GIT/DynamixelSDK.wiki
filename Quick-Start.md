@@ -1,16 +1,26 @@
-###Episode 1-Introduction to the Dynamixel SDK, the Dynamixel SDK Wiki, and the Issues Section
-###Episode 2-Hardware Setup
-###Episode 3.1-Software Prepraration - Overview
-###Episode 3.2-Software Preparation - Linux
-###Episode 3.3-Software Preparation - Windows
-###Episode 4.1-ReadWrite C++ Example - Overview
-###Episode 4.2-ReadWrite C++ Example - Linux
-###Episode 4.3-ReadWrite C++ Example - Windows
-###Parting Thoughts
+<!--
+**[Episode 1-Introduction to the Dynamixel SDK, the Dynamixel SDK Wiki, and the Issues Section](#episode 1-introduction to the dynamixel sdk, the dynamixel sdk wiki, and the issues section)**
+
+**[Episode 2-Hardware Setup](#windows)**
+
+**[Episode 3.1-Software Prepraration - Overview](#windows)**
+
+**[Episode 3.2-Software Preparation - Linux](#windows)**
+
+**[Episode 3.3-Software Preparation - Windows](#windows)**
+
+**[Episode 4.1-ReadWrite C++ Example - Overview](#windows)**
+
+**[Episode 4.2-ReadWrite C++ Example - Linux](#windows)**
+
+**[Episode 4.3-ReadWrite C++ Example - Windows](#windows)**
+
+**[Parting Thoughts](#windows)**
+-->
 
 ---------------------------------------------------------------------------------
 
-###Episode 1-Introduction to the Dynamixel SDK, the Dynamixel SDK Wiki, and the Issues Section
+### Episode 1-Introduction to the Dynamixel SDK, the Dynamixel SDK Wiki, and the Issues Section
 
 [![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/DynamixelSDK/Quick%20Start/Episode%201-Introduction%20to%20the%20Dynamixel%20SDK%2C%20the%20Dynamixel%20SDK%20Wiki%2C%20and%20the%20Issues%20Section.png)](https://www.youtube.com/watch?v=F-sXbIAM0jc&index=1&list=PLEf1s0tzVSnSgVzf4AREpat_P_HRLSiDn)
 
