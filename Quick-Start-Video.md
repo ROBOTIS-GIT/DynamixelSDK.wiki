@@ -16,6 +16,12 @@
 
 * [Parting Thoughts](https://www.youtube.com/watch?v=2-6v9EbpD2k&index=9&list=PLEf1s0tzVSnSgVzf4AREpat_P_HRLSiDn)
 
+* [MATLAB Episode 1: Software Preparation - Windows](https://youtu.be/RcnVYqhGYiQ)
+
+* [MATLAB Episode 2: Software Preparation - Windows](https://youtu.be/znlH9_rIfsA)
+
+* [MATLAB Episode 3: Software Preparation - Windows](https://youtu.be/eGG-RIVKtrs)
+
 
 ---------------------------------------------------------------------------------
 
