@@ -16,11 +16,13 @@
 
 * [Parting Thoughts](https://www.youtube.com/watch?v=2-6v9EbpD2k&index=9&list=PLEf1s0tzVSnSgVzf4AREpat_P_HRLSiDn)
 
+* [MATLAB Introduction](https://youtu.be/-D092sAx_DU?list=PLEf1s0tzVSnSQQI0jCncWVSX3mnHmqSck)
+
 * [MATLAB Episode 1: Software Preparation - Windows](https://youtu.be/RcnVYqhGYiQ)
 
-* [MATLAB Episode 2: Software Preparation - Windows](https://youtu.be/znlH9_rIfsA)
+* [MATLAB Episode 2: ReadWrite MATLAB Example Single Port Control - Windows](https://youtu.be/znlH9_rIfsA)
 
-* [MATLAB Episode 3: Software Preparation - Windows](https://youtu.be/eGG-RIVKtrs)
+* [MATLAB Episode 3: ReadWrite MATLAB Example Multi-Port Control- Windows](https://youtu.be/eGG-RIVKtrs)
 
 
 ---------------------------------------------------------------------------------
