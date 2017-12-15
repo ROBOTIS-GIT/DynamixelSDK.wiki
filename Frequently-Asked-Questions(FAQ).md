@@ -1,1 +1,0 @@
-#### [[F1. Difference between the read write example, the sync read write example, the bulk read write example, and the Indirect Address example]]
